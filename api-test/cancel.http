@@ -1,0 +1,2 @@
+DELETE http://localhost:8080/events/1/cancel
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFnYW1hcm9yYUBnbWFpbC5jb20iLCJleHAiOjE3Njk2MzU4NzMsInVzZXJJZCI6MX0.EOMvZRw-4RKGSaizZu0C1JbcVTBvp5lq6l1W3gNEWmU

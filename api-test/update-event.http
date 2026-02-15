@@ -1,0 +1,13 @@
+PUT http://localhost:8080/events/1
+Content-Type: application/json
+authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFnYW1AZ21haWwuY29tIiwiZXhwIjoxNzY5NjEyODQ4LCJ1c2VySWQiOjF9.wG0Ygv2Rcf2EHWKprGN6gu6-vnANrSZckK0el9YPmSM
+
+{
+    
+  "name": "new test event",
+  "description": "new test",
+  "location": "A test location",
+  "datetime": "2026-01-15T19:30:00Z"
+
+
+}
